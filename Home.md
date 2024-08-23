@@ -4,6 +4,6 @@
 
 [👷‍♀️ Bouwen](https://github.com/joelle78/journey-mastering-js/wiki/3.-Bouwen)
 
-[🚀 Integreren]()
+[🚀 Integreren](https://github.com/joelle78/journey-mastering-js/wiki/4.-Integreren)
 
 [🧪 Testen]()
