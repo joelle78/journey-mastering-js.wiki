@@ -2,7 +2,7 @@
 
 [🎨 Ontwerpen](https://github.com/joelle78/journey-mastering-js/wiki/2.-Ontwerpen)
 
-[🤺 Bouwen]()
+[👷‍♀️ Bouwen](https://github.com/joelle78/journey-mastering-js/wiki/3.-Bouwen)
 
 [🚀 Integreren]()
 
