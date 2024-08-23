@@ -1,1 +1,9 @@
-Welcome to the journey-mastering-js wiki!
+[☕ Analyseren]()
+
+[🎨 Ontwerpen]()
+
+[🤺 Bouwen]()
+
+[🚀 Integreren]()
+
+[🧪 Testen]()
